@@ -1,0 +1,8 @@
+{
+  "task_description": "Decide whether a phone photo shows real food or drink as a main subject.",
+  "output_mode": "single",
+  "categories": [
+    {"label": "food", "ja": "食べ物", "description": "Real food or drink served or eaten in front of the photographer is a main subject."},
+    {"label": "not food", "ja": "食べ物以外", "description": "No real food is a main subject, or food only appears on a screen, monitor, poster or printed image."}
+  ]
+}

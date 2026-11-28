@@ -1,0 +1,15 @@
+definition_version: 2
+entities:
+  food_photo_map:
+    type: streamlit
+    identifier:
+      name: FOOD_PHOTO_MAP
+      database: FOOD_PHOTO_MAP
+      schema: APP
+    title: "食べ物写真マップ"
+    query_warehouse: FOOD_MAP_WH
+    runtime_name: SYSTEM$WAREHOUSE_RUNTIME  # コンテナではなくウェアハウスで動かす
+    main_file: streamlit_app.py
+    artifacts:
+      - streamlit_app.py
+      - environment.yml

@@ -1,0 +1,8 @@
+name: food_photo_map
+channels:
+  - snowflake
+dependencies:
+  - streamlit=1.52.2
+  - pydeck
+  - pandas
+  - pillow

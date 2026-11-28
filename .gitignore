@@ -1,0 +1,14 @@
+# 写真・Takeout・作業データはリポジトリに含めない
+takeout/
+data/
+out/
+*.zip
+*.heic
+*.HEIC
+*.jpg
+*.jpeg
+*.png
+*.csv
+.env
+__pycache__/
+app/output/
